@@ -4,7 +4,7 @@
         
    <url>
       <loc>https://www.drsantoshguptaivf.com/</loc>
-      <lastmod>2026-11-23</lastmod>
+      <lastmod>2026-11-25</lastmod>
       <priority>1.00</priority>
       <image:image>
          <image:loc>https://www.drsantoshguptaivf.com/assets/images/Cover2.jpg</image:loc>
@@ -159,7 +159,7 @@
 
    <url>
       <loc>https://www.drsantoshguptaivf.com/blog.html</loc>
-      <lastmod>2026-11-23</lastmod>
+      <lastmod>2026-11-25</lastmod>
       <priority>0.80</priority>
    </url>
 
@@ -404,6 +404,16 @@
       <image:image>
          <image:loc>https://www.drsantoshguptaivf.com/assets/images/gallery-21.jpg</image:loc>
          <image:title>Dr. Santosh Gupta presenting advanced ICSI and male infertility protocols in Bengaluru</image:title>
+      </image:image>
+   </url>
+
+   <url>
+      <loc>https://www.drsantoshguptaivf.com/adenomyosis-ivf-implantation-treatment-bengaluru.html</loc>
+      <lastmod>2026-11-25</lastmod>
+      <priority>0.80</priority>
+      <image:image>
+         <image:loc>https://www.drsantoshguptaivf.com/assets/images/gallery-23.jpg</image:loc>
+         <image:title>Dr. Santosh Gupta discussing adenomyosis and IVF implantation in Bengaluru</image:title>
       </image:image>
    </url>
 
