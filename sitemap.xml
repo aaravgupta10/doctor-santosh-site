@@ -4,7 +4,7 @@
         
    <url>
       <loc>https://www.drsantoshguptaivf.com/</loc>
-      <lastmod>2026-11-30</lastmod>
+      <lastmod>2026-12-04</lastmod>
       <priority>1.00</priority>
       <image:image>
          <image:loc>https://www.drsantoshguptaivf.com/assets/images/Cover2.jpg</image:loc>
@@ -159,7 +159,7 @@
 
    <url>
       <loc>https://www.drsantoshguptaivf.com/blog.html</loc>
-      <lastmod>2026-11-30</lastmod>
+      <lastmod>2026-12-04</lastmod>
       <priority>0.80</priority>
    </url>
 
@@ -434,6 +434,16 @@
       <image:image>
          <image:loc>https://www.drsantoshguptaivf.com/assets/images/gallery-19.jpg</image:loc>
          <image:title>Dr. Santosh Gupta comparing Mini-IVF and conventional IVF protocols in Bengaluru</image:title>
+      </image:image>
+   </url>
+
+   <url>
+      <loc>https://www.drsantoshguptaivf.com/thyroid-anti-tpo-antibodies-ivf-success-bengaluru.html</loc>
+      <lastmod>2026-12-04</lastmod>
+      <priority>0.80</priority>
+      <image:image>
+         <image:loc>https://www.drsantoshguptaivf.com/assets/images/gallery-20.jpg</image:loc>
+         <image:title>Dr. Santosh Gupta presenting thyroid and hormonal fertility protocols in Bengaluru</image:title>
       </image:image>
    </url>
 
