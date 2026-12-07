@@ -1793,8 +1793,8 @@
     "excerpt": "Up to 30% of women with normal pelvic ultrasounds have subtle uterine polyps, adhesions, or micro-septums. Discover why pre-IVF hysteroscopy is the gold standard.",
     "cta_headline": "Preparing for IVF or Facing Unexplained Failures?",
     "cta_text": "Schedule a comprehensive cavity assessment with Dr. Santosh Gupta at Nova IVF Fertility in Koramangala or Bannerghatta Road, Bengaluru.",
-    "published": false,
-    "published_date": null,
+    "published": true,
+    "published_date": "2026-12-07",
     "sections": [
       {
         "type": "intro",
@@ -1966,6 +1966,89 @@
         "paragraphs": [
           "At Nova IVF Fertility in Koramangala and Bannerghatta Road, we counsel hundreds of ambitious women every year about fertility preservation. Egg freezing is not an emotional admission of panic; it is proactive biological insurance.",
           "It frees you from the pressure of making hasty relationship decisions simply out of fear of your biological clock. If you are in your early-to-mid 30s and not planning to conceive within the next 2 to 3 years, scheduling a baseline AMH test is the smartest, most empowering healthcare decision you can make."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "uterine-natural-killer-cells-ivf-immunology-bengaluru",
+    "title": "Uterine Natural Killer (uNK) Cells in IVF: When Does the Immune System Reject Embryos?",
+    "category": "Reproductive Immunology",
+    "seo_title": "uNK Cells & Immune IVF Failure | Dr. Santosh Gupta Bengaluru",
+    "meta_description": "Recurrent IVF failure or unexplained miscarriages? Dr. Santosh Gupta explains Uterine Natural Killer (uNK) cells, immunological rejection, and therapies in Bengaluru.",
+    "og_description": "Learn how elevated uterine Natural Killer cells can attack implanting embryos and how immunomodulatory protocols restore IVF success in Bengaluru.",
+    "image": "assets/images/gallery-20.jpg",
+    "image_alt": "Senior IVF Specialist Dr. Santosh Gupta presenting clinical insights on reproductive immunology and uNK cells in Bengaluru",
+    "image_title": "Dr. Santosh Gupta discussing uterine natural killer cells and IVF immunology in Bengaluru",
+    "excerpt": "When chromosomally normal embryos fail to implant, an overactive maternal immune system may be attacking the embryo. Discover how uNK testing guides treatment.",
+    "cta_headline": "Suspecting Immune Factors in Your IVF Failures?",
+    "cta_text": "Schedule a specialized reproductive immunology consultation with Dr. Santosh Gupta at Nova IVF Fertility in Koramangala or Bannerghatta Road, Bengaluru.",
+    "published": false,
+    "published_date": null,
+    "sections": [
+      {
+        "type": "intro",
+        "paragraphs": [
+          "An embryo is biologically unique: because half of its genetic material originates from the father, it is an 'allograft'—a foreign entity that the maternal immune system must tolerate rather than attack. In normal conception, the uterus undergoes a miraculous state of immune tolerance.",
+          "However, in a subset of women experiencing Recurrent Implantation Failure (RIF) or recurrent early pregnancy losses, this immune tolerance breaks down. The maternal immune system mistakenly identifies the trophoblast cells of the embryo as harmful invaders.",
+          "At Nova IVF Fertility in Bengaluru, Senior IVF Consultant Dr. Santosh Gupta investigates the role of <strong>Uterine Natural Killer (uNK) cells, TH1/TH2 cytokine ratios, and autoantibodies</strong> to design personalized immunological treatment protocols."
+        ]
+      },
+      {
+        "type": "heading",
+        "title": "What Are Uterine Natural Killer (uNK) Cells?"
+      },
+      {
+        "type": "paragraphs",
+        "paragraphs": [
+          "Unlike peripheral blood Natural Killer (pNK) cells that circulate to destroy viruses and cancer cells, <strong>Uterine Natural Killer (uNK) cells</strong> reside specifically within the endometrial lining. Under normal conditions, they are essential for remodeling the spiral arteries that nourish the placenta.",
+          "However, when uNK cell density is excessively high or when their cytotoxicity is improperly regulated, they secrete pro-inflammatory cytokines like TNF-alpha and Interferon-gamma. These cytokines induce micro-thrombosis at the implantation site and trigger apoptosis (programmed cell death) in the invading blastocyst."
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "fa-solid fa-shield-virus",
+        "title": "uNK Biopsy vs Blood Tests",
+        "text": "Peripheral blood NK cell levels do not always mirror what is happening inside the uterus. A luteal-phase endometrial biopsy with CD56+ immunohistochemistry provides the most accurate assessment of uterine immune activity."
+      },
+      {
+        "type": "heading",
+        "title": "Evidence-Based Immunomodulatory Therapies"
+      },
+      {
+        "type": "cards",
+        "cards": [
+          {
+            "icon": "fa-solid fa-droplet",
+            "title": "Intralipid Infusions",
+            "description": "Fat emulsion infusions containing soybean oil and egg phospholipids that safely down-regulate excessive NK cell cytotoxicity without compromising maternal immunity."
+          },
+          {
+            "icon": "fa-solid fa-pills",
+            "title": "Low-Dose Corticosteroids",
+            "description": "Oral prednisolone or methylprednisolone administered from early cycle to dampen uterine inflammatory cytokine cascades during the implantation window."
+          },
+          {
+            "icon": "fa-solid fa-shield-halved",
+            "title": "Low-Dose Aspirin & LMWH",
+            "description": "Anti-platelet and anti-coagulant therapies that prevent micro-vascular clotting in fragile decidual spiral arteries."
+          },
+          {
+            "icon": "fa-solid fa-sun",
+            "title": "Vitamin D3 Optimization",
+            "description": "Correcting vitamin D deficiency, which acts as a potent biological immunomodulator shifting the uterus from inflammatory TH1 to receptive TH2 dominance."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "title": "Dr. Santosh Gupta's Clinical Verdict"
+      },
+      {
+        "type": "paragraphs",
+        "paragraphs": [
+          "Reproductive immunology is an advanced field requiring scientific caution. We do not recommend aggressive immune therapies blindly; rather, we reserve these targeted protocols for patients with proven recurrent implantation failure or unexplained miscarriages.",
+          "If you have suffered multiple failed transfers with top-quality embryos, evaluating your endometrial immune environment can unlock the answers you need. We welcome you to our Bengaluru clinics for a thorough, evidence-based review."
         ]
       }
     ]
