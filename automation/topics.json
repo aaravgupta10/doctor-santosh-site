@@ -1888,8 +1888,8 @@
     "excerpt": "For modern working women in Bengaluru who wish to delay motherhood without sacrificing genetic parenthood, social egg freezing stops the biological clock. Here is what the science shows.",
     "cta_headline": "Thinking About Preserving Your Fertility for the Future?",
     "cta_text": "Schedule a confidential, pressure-free ovarian reserve evaluation with Dr. Santosh Gupta at Nova IVF Fertility in Koramangala or Bannerghatta Road, Bengaluru.",
-    "published": false,
-    "published_date": null,
+    "published": true,
+    "published_date": "2026-12-09",
     "sections": [
       {
         "type": "intro",
@@ -2049,6 +2049,89 @@
         "paragraphs": [
           "Reproductive immunology is an advanced field requiring scientific caution. We do not recommend aggressive immune therapies blindly; rather, we reserve these targeted protocols for patients with proven recurrent implantation failure or unexplained miscarriages.",
           "If you have suffered multiple failed transfers with top-quality embryos, evaluating your endometrial immune environment can unlock the answers you need. We welcome you to our Bengaluru clinics for a thorough, evidence-based review."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "thrombophilia-heparin-aspirin-ivf-miscarriage-bengaluru",
+    "title": "Inherited Thrombophilia and IVF: How Low Molecular Weight Heparin Prevents Pregnancy Loss",
+    "category": "High-Risk Pregnancy & RPL",
+    "seo_title": "Thrombophilia & LMWH in IVF | Dr. Santosh Gupta Bengaluru",
+    "meta_description": "Repeated miscarriages or IVF failures? Dr. Santosh Gupta explains how inherited thrombophilia causes micro-clots in the placenta and how Heparin & Aspirin restore live births.",
+    "og_description": "Understand how Factor V Leiden, Protein C/S deficiency, and MTHFR gene mutations cause pregnancy loss and how LMWH (Clexane/Enoxaparin) saves pregnancies in Bengaluru.",
+    "image": "assets/images/gallery-2.jpg",
+    "image_alt": "Senior fertility specialist Dr. Santosh Gupta addressing a medical conference on recurrent pregnancy loss and thrombophilia protocols",
+    "image_title": "Dr. Santosh Gupta presenting thrombophilia and recurrent miscarriage protocols in Bengaluru",
+    "excerpt": "Silent clotting disorders often cause early embryo loss by cutting off micro-capillaries in the placenta. Learn how Low Molecular Weight Heparin protects your pregnancy.",
+    "cta_headline": "Experienced Recurrent Miscarriages or Failed Transfers?",
+    "cta_text": "Schedule a detailed recurrent pregnancy loss evaluation with Dr. Santosh Gupta at Nova IVF Fertility in Koramangala or Bannerghatta Road, Bengaluru.",
+    "published": false,
+    "published_date": null,
+    "sections": [
+      {
+        "type": "intro",
+        "paragraphs": [
+          "For couples attempting conception, nothing is more bewildering than achieving a positive pregnancy test, only to lose the heartbeat at 6, 8, or 10 weeks. When this trauma happens more than once, genetic, anatomical, and hematological investigations are paramount.",
+          "One of the most treatable root causes of recurrent pregnancy loss and late implantation failure is <strong>Thrombophilia</strong>—a group of genetic and acquired conditions that predispose blood to form microscopic clots too easily.",
+          "At Nova IVF Fertility in Bengaluru, Senior IVF Specialist Dr. Santosh Gupta screens for inherited and acquired thrombophilias to administer targeted anticoagulant therapy that preserves early placental circulation."
+        ]
+      },
+      {
+        "type": "heading",
+        "title": "How Thrombophilia Sabotages Implantation and Pregnancy"
+      },
+      {
+        "type": "paragraphs",
+        "paragraphs": [
+          "During the early weeks of pregnancy, the developing embryo invades the maternal uterine wall, transforming narrow maternal spiral arteries into wide, low-resistance vascular channels. This nascent placental circulation involves capillaries so microscopic that even a tiny micro-thrombus (blood clot) can completely cut off oxygen and nutrient delivery to the embryo.",
+          "In women with thrombophilia, the delicate balance between clotting and clot-dissolving factors is skewed toward hypercoagulability. Micro-thrombi develop at the maternal-fetal interface, causing embryonic demise, subchorionic hematomas, or fetal growth restriction."
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "fa-solid fa-syringe",
+        "title": "Low Molecular Weight Heparin (LMWH)",
+        "text": "Daily subcutaneous injections of Enoxaparin (Clexane) or Dalteparin, combined with low-dose aspirin, prevent micro-clotting and promote trophoblast invasion with extraordinary safety for both mother and fetus."
+      },
+      {
+        "type": "heading",
+        "title": "Key Thrombophilia Markers We Screen in Bengaluru"
+      },
+      {
+        "type": "cards",
+        "cards": [
+          {
+            "icon": "fa-solid fa-dna",
+            "title": "Factor V Leiden & Prothrombin Gene",
+            "description": "Common inherited mutations that impair the body's natural anticoagulant mechanisms, dramatically increasing thrombosis risk."
+          },
+          {
+            "icon": "fa-solid fa-vial-virus",
+            "title": "Antiphospholipid Syndrome (APLA)",
+            "description": "Acquired autoimmune antibodies (Lupus Anticoagulant, Anticardiolipin, Anti-Beta2 Glycoprotein) that attack maternal blood vessel linings."
+          },
+          {
+            "icon": "fa-solid fa-shield-halved",
+            "title": "Protein C, Protein S & Antithrombin III",
+            "description": "Deficiencies in these natural anticoagulant proteins lead to unopposed fibrin formation in the placental bed."
+          },
+          {
+            "icon": "fa-solid fa-chart-line",
+            "title": "MTHFR & Homocysteine",
+            "description": "Elevated serum homocysteine levels due to MTHFR gene variants that cause vascular endothelial inflammation and micro-clotting."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "title": "Dr. Santosh Gupta's Guidance"
+      },
+      {
+        "type": "paragraphs",
+        "paragraphs": [
+          "If you have endured repeated miscarriages, do not lose hope. In the vast majority of cases where thrombophilia is identified, instituting a precise regimen of low-dose aspirin and LMWH from the day of embryo transfer or positive beta-hCG transforms a history of pregnancy loss into a healthy live birth.",
+          "Visit us at our Koramangala or Bannerghatta Road clinics in Bengaluru to review your history and establish a protective clinical roadmap."
         ]
       }
     ]
