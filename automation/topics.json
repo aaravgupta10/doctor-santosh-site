@@ -1983,8 +1983,8 @@
     "excerpt": "When chromosomally normal embryos fail to implant, an overactive maternal immune system may be attacking the embryo. Discover how uNK testing guides treatment.",
     "cta_headline": "Suspecting Immune Factors in Your IVF Failures?",
     "cta_text": "Schedule a specialized reproductive immunology consultation with Dr. Santosh Gupta at Nova IVF Fertility in Koramangala or Bannerghatta Road, Bengaluru.",
-    "published": false,
-    "published_date": null,
+    "published": true,
+    "published_date": "2026-12-11",
     "sections": [
       {
         "type": "intro",
@@ -2132,6 +2132,73 @@
         "paragraphs": [
           "If you have endured repeated miscarriages, do not lose hope. In the vast majority of cases where thrombophilia is identified, instituting a precise regimen of low-dose aspirin and LMWH from the day of embryo transfer or positive beta-hCG transforms a history of pregnancy loss into a healthy live birth.",
           "Visit us at our Koramangala or Bannerghatta Road clinics in Bengaluru to review your history and establish a protective clinical roadmap."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "uterine-fibroids-myomectomy-ivf-implantation-bengaluru",
+    "title": "Uterine Fibroids and Fertility: Which Fibroids Must Be Removed Before Starting IVF?",
+    "category": "Gynecological Surgery",
+    "seo_title": "Fibroids & IVF: When is Surgery Needed? | Dr. Santosh Gupta",
+    "meta_description": "Diagnosed with fibroids before IVF? Dr. Santosh Gupta explains which fibroids reduce implantation rates (submucosal vs intramural) and when myomectomy is necessary in Bengaluru.",
+    "og_description": "A clear clinical guide on uterine fibroids and fertility: understand FIGO classifications, surgical vs non-surgical management, and IVF success in Bengaluru.",
+    "image": "assets/images/gallery-23.jpg",
+    "image_alt": "Senior Gynecologist and IVF Specialist Dr. Santosh Gupta receiving felicitation for endoscopic surgical excellence in Bengaluru",
+    "image_title": "Dr. Santosh Gupta discussing uterine fibroids and fertility surgery in Bengaluru",
+    "excerpt": "Not all fibroids cause infertility. Learn which fibroid locations directly obstruct implantation and how minimally invasive surgery prepares the uterus for IVF.",
+    "cta_headline": "Have You Been Diagnosed with Uterine Fibroids?",
+    "cta_text": "Get an expert gynecological and fertility opinion from Dr. Santosh Gupta at Nova IVF Fertility in Koramangala or Bannerghatta Road, Bengaluru.",
+    "published": false,
+    "published_date": null,
+    "sections": [
+      {
+        "type": "intro",
+        "paragraphs": [
+          "Uterine fibroids (leiomyomas) are non-cancerous muscular tumors of the uterus found in up to 30% to 50% of women in their 30s and 40s. Many women are alarmed when a routine ultrasound reveals fibroids, immediately wondering: 'Can I still get pregnant? Do I need major surgery before doing IVF?'",
+          "The answer depends entirely on one golden rule: <strong>Location is far more important than size</strong>.",
+          "A large 6 cm subserosal fibroid protruding outward toward the abdomen may have zero impact on your ability to conceive, whereas a tiny 1 cm submucosal fibroid bulging into the endometrial cavity can completely sabotage embryo implantation."
+        ]
+      },
+      {
+        "type": "heading",
+        "title": "The Three Main Types of Uterine Fibroids"
+      },
+      {
+        "type": "cards",
+        "cards": [
+          {
+            "icon": "fa-solid fa-triangle-exclamation",
+            "title": "Submucosal Fibroids (Inside Cavity)",
+            "description": "Develop just beneath the inner uterine lining and distort the cavity. <strong>Must always be removed</strong> before IVF because they cut implantation rates in half and increase miscarriage risk."
+          },
+          {
+            "icon": "fa-solid fa-circle-question",
+            "title": "Intramural Fibroids (Inside Muscle)",
+            "description": "Located within the muscular uterine wall. If larger than 4 to 5 cm or if they indent the endometrial lining, laparoscopic myomectomy is strongly recommended."
+          },
+          {
+            "icon": "fa-solid fa-circle-check",
+            "title": "Subserosal Fibroids (Outside Uterus)",
+            "description": "Grow on the outer surface of the uterus. They rarely interfere with embryo implantation or pregnancy and generally do not require surgical intervention."
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "fa-solid fa-wand-magic-sparkles",
+        "title": "Hysteroscopic Myomectomy",
+        "text": "Submucosal fibroids can be removed in a gentle day-care procedure via hysteroscopy through the natural vaginal canal—no cuts, no stitches, and quick recovery."
+      },
+      {
+        "type": "heading",
+        "title": "How Dr. Santosh Gupta Determines the Best Approach"
+      },
+      {
+        "type": "paragraphs",
+        "paragraphs": [
+          "At Nova IVF Fertility in Bengaluru, we use high-definition 3D saline-infusion sonography (SIS) and diagnostic hysteroscopy to map the exact relationship between your fibroids and the endometrial lining.",
+          "If surgery is indicated, minimally invasive hysteroscopic or laparoscopic myomectomy preserves your uterine muscle strength for future labor and delivers an optimal uterine cavity for embryo transfer."
         ]
       }
     ]
