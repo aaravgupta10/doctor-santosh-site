@@ -4,7 +4,7 @@ Ensures a continuous, zero-downtime backlog of high-value, patient-intent,
 SEO & GEO-optimized clinical blog posts tailored to Bengaluru patients.
 
 Features:
-1. Dynamic AI Generation: Calls Gemini API (gemini-2.0-flash / gemini-1.5-flash)
+1. Dynamic AI Generation: Calls Gemini API
    with knowledge of existing topics to invent fresh, non-duplicative, high-converting topics.
 2. Resilient Clinical Vault Fallback: If GEMINI_API_KEY is missing or fails,
    falls back to an extensive built-in clinical topic vault with pre-structured clinical content.
@@ -330,7 +330,10 @@ CLINICAL_VAULT_TOPICS = [
 ]
 
 
-def generate_with_gemini(user_prompt, covered_titles=None):
+GENERATION_MODELS = ("gemini-3.5-flash-lite", "gemini-3.1-flash-lite")
+
+
+def generate_with_gemini(user_prompt, covered_titles=None, unavailable=None):
     """
     Calls Gemini API with fallbacks across models.
     Returns parsed JSON topic object or None.
@@ -340,12 +343,8 @@ def generate_with_gemini(user_prompt, covered_titles=None):
         print("[INFO] GEMINI_API_KEY environment variable is empty.")
         return None
 
-    # Models to attempt in priority order
-    models_to_try = [
-        "gemini-2.0-flash",
-        "gemini-1.5-flash",
-        "gemini-1.5-pro"
-    ]
+    if unavailable is None:
+        unavailable = set()
 
     context_prompt = ""
     if covered_titles:
@@ -375,12 +374,14 @@ def generate_with_gemini(user_prompt, covered_titles=None):
     }
     data = json.dumps(payload).encode("utf-8")
 
-    for model_name in models_to_try:
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent?key={api_key}"
+    for model_name in GENERATION_MODELS:
+        if model_name in unavailable:
+            continue
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent"
         req = urllib.request.Request(
             url,
             data=data,
-            headers={"Content-Type": "application/json"}
+            headers={"Content-Type": "application/json", "x-goog-api-key": api_key}
         )
 
         try:
@@ -399,6 +400,8 @@ def generate_with_gemini(user_prompt, covered_titles=None):
                     print(f"[AI SUCCESS] Generated topic using model '{model_name}': '{topic_obj['title']}'")
                     return topic_obj
         except urllib.error.HTTPError as e:
+            if e.code == 404:
+                unavailable.add(model_name)
             print(f"[WARNING] Model {model_name} returned HTTP {e.code}: {e.reason}")
         except Exception as e:
             print(f"[WARNING] Model {model_name} failed: {e}")
@@ -412,6 +415,11 @@ def validate_topic_schema(topic):
     for k in required_keys:
         if k not in topic or not topic[k]:
             return False
+
+    if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", topic["slug"]):
+        return False
+    if os.path.exists(os.path.join(ROOT_DIR, topic["slug"] + ".html")):
+        return False
 
     if not isinstance(topic["sections"], list) or len(topic["sections"]) < 3:
         return False
@@ -490,12 +498,16 @@ def auto_replenish_queue(min_buffer=3):
             "Managing high BMI and metabolic syndrome before IVF stimulation in Bengaluru",
             "Fertility preservation for breast cancer patients: random start stimulation and aromatase inhibitors"
         ]
+        unavailable = set()
         for seed in candidate_seeds:
-            if added >= needed:
+            if added >= needed or len(unavailable) == len(GENERATION_MODELS):
                 break
-            new_topic = generate_with_gemini(seed, covered_titles=existing_titles)
+            new_topic = generate_with_gemini(seed, covered_titles=existing_titles, unavailable=unavailable)
             if new_topic:
+                if new_topic["slug"] in existing_slugs or new_topic["title"].lower() in existing_titles:
+                    continue
                 add_topic_to_queue(new_topic)
+                existing_slugs.add(new_topic["slug"])
                 existing_titles.add(new_topic["title"].lower())
                 added += 1
 

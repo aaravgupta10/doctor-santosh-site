@@ -69,16 +69,6 @@ def find_next_topic(topics, specific_slug=None):
         if not t.get("published", False):
             return t
 
-    # If all existing topics are published, try autonomous AI replenishment
-    try:
-        import ai_generator
-        print("[INFO] All pre-queued topics published! Attempting autonomous replenishment...")
-        new_topic = ai_generator.auto_replenish_queue()
-        if new_topic:
-            return new_topic
-    except Exception as e:
-        print(f"[WARNING] Could not auto-replenish topics: {e}")
-            
     return None
 
 
