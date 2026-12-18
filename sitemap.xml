@@ -4,7 +4,7 @@
         
    <url>
       <loc>https://www.drsantoshguptaivf.com/</loc>
-      <lastmod>2026-12-16</lastmod>
+      <lastmod>2026-12-18</lastmod>
       <priority>1.00</priority>
       <image:image>
          <image:loc>https://www.drsantoshguptaivf.com/assets/images/Cover2.jpg</image:loc>
@@ -159,7 +159,7 @@
 
    <url>
       <loc>https://www.drsantoshguptaivf.com/blog.html</loc>
-      <lastmod>2026-12-16</lastmod>
+      <lastmod>2026-12-18</lastmod>
       <priority>0.80</priority>
    </url>
 
@@ -494,6 +494,16 @@
       <image:image>
          <image:loc>https://www.drsantoshguptaivf.com/assets/images/gallery-23.jpg</image:loc>
          <image:title>Dr. Santosh Gupta discussing uterine fibroids and fertility surgery in Bengaluru</image:title>
+      </image:image>
+   </url>
+
+   <url>
+      <loc>https://www.drsantoshguptaivf.com/endometrial-scratch-vs-receptivity-for-ivf-failure-bengaluru.html</loc>
+      <lastmod>2026-12-18</lastmod>
+      <priority>0.80</priority>
+      <image:image>
+         <image:loc>https://www.drsantoshguptaivf.com/assets/images/gallery-22.jpg</image:loc>
+         <image:title>Endometrial health and IVF success strategies</image:title>
       </image:image>
    </url>
 
