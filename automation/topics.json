@@ -2301,8 +2301,8 @@
     "excerpt": "For women facing poor ovarian response, growth hormone co-treatment is emerging as a promising strategy to enhance oocyte quality. Dr. Santosh Gupta explores the clinical evidence behind this approach.",
     "cta_headline": "Explore Personalized Fertility Care",
     "cta_text": "Schedule a personalized consultation with Dr. Santosh Gupta at Nova IVF Fertility in Koramangala or Bannerghatta Road, Bengaluru.",
-    "published": false,
-    "published_date": null,
+    "published": true,
+    "published_date": "2026-12-21",
     "sections": [
       {
         "type": "intro",
@@ -2460,6 +2460,91 @@
         "paragraphs": [
           "High sperm DNA fragmentation is a formidable hurdle, but it is not an insurmountable barrier to parenthood. By moving beyond cookie-cutter protocols and correctly identifying whether medical therapy, surgical correction, or testicular retrieval is required, couples can significantly alter their trajectory toward a successful pregnancy. Dr. Santosh Gupta is dedicated to providing transparent, highly customized fertility care that investigates every facet of both partners' reproductive health.",
           "If you have experienced unexplained embryo arrest, recurrent miscarriages, or failed IVF cycles despite good-quality eggs, a comprehensive male factor evaluation is essential. Schedule a consultation at our Koramangala or Bannerghatta Road clinics in Bengaluru to explore a bespoke roadmap designed to build your family safely and effectively."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "endometrial-receptivity-vs-scratching-for-rif-bengaluru",
+    "title": "Beyond the Scratch: Optimizing Endometrial Receptivity for Recurrent Implantation Failure",
+    "category": "Recurrent Implantation Failure",
+    "seo_title": "Endometrial Scratch vs Receptivity for RIF | Dr. Santosh Gupta",
+    "meta_description": "Struggling with recurrent IVF failure? Dr. Santosh Gupta explains why endometrial scratching is evolving and how to optimize your uterine receptivity in Bengaluru.",
+    "og_description": "Is endometrial scratching the answer to your RIF? Dr. Santosh Gupta explores the shift from mechanical injury to molecular receptivity for better IVF outcomes.",
+    "image": "assets/images/gallery-22.jpg",
+    "image_alt": "Dr. Santosh Gupta discussing endometrial receptivity with a patient in Bengaluru",
+    "image_title": "Endometrial Receptivity and RIF Management",
+    "excerpt": "For couples facing recurrent implantation failure, the focus is shifting from mechanical endometrial injury to precise molecular receptivity. Dr. Santosh Gupta explains the modern approach to preparing the uterus for success.",
+    "cta_headline": "Consultation CTA Headline",
+    "cta_text": "Schedule a personalized consultation with Dr. Santosh Gupta at Nova IVF Fertility in Koramangala or Bannerghatta Road, Bengaluru.",
+    "published": false,
+    "published_date": null,
+    "sections": [
+      {
+        "type": "intro",
+        "paragraphs": [
+          "Recurrent Implantation Failure (RIF) is one of the most emotionally taxing hurdles in the fertility journey. For years, the 'endometrial scratch'—a minor mechanical injury to the uterine lining—was a standard recommendation to boost implantation rates.",
+          "However, as reproductive medicine evolves, our understanding of the endometrium has shifted from a simple physical barrier to a complex, dynamic environment. At my clinics in Koramangala and Bannerghatta Road, I prioritize evidence-based strategies that move beyond generic 'scratching' to personalized receptivity optimization.",
+          "In this article, we explore why the paradigm is shifting and how we can better prepare your uterus for a successful pregnancy."
+        ]
+      },
+      {
+        "type": "heading",
+        "title": "The Evolution of Endometrial Preparation"
+      },
+      {
+        "type": "paragraphs",
+        "paragraphs": [
+          "The theory behind the endometrial scratch was that the injury would trigger a healing response, releasing cytokines and growth factors that make the lining more 'sticky' for an embryo. While some studies showed promise, recent large-scale clinical trials have questioned its universal effectiveness.",
+          "Today, we recognize that RIF is rarely solved by a one-size-fits-all procedure. Instead, we look at the 'Endometrial Receptivity Window'—the specific time frame when the uterus is biologically prepared to accept an embryo. If the embryo is transferred outside this window, even a perfectly healthy embryo may fail to implant."
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "fa-solid fa-notes-medical",
+        "title": "Clinical Takeaway",
+        "text": "Mechanical injury is no longer considered a standard 'fix' for RIF. Precision diagnostics that identify the specific molecular window of implantation offer a significantly higher success rate for patients with repeated failures."
+      },
+      {
+        "type": "heading",
+        "title": "Modern Strategies for Uterine Optimization"
+      },
+      {
+        "type": "cards",
+        "cards": [
+          {
+            "icon": "fa-solid fa-circle-check",
+            "title": "Molecular Profiling",
+            "description": "Using advanced transcriptomic testing to identify the exact day your endometrium is receptive, rather than relying on standard timing."
+          },
+          {
+            "icon": "fa-solid fa-circle-check",
+            "title": "Microbiome Balancing",
+            "description": "Addressing the uterine microbiome (EMMA/ALICE) to ensure a healthy environment that supports embryo attachment."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "title": "Evidence-Based Guidance"
+      },
+      {
+        "type": "list",
+        "items": [
+          "<strong>Personalized Timing:</strong> We prioritize ERA testing over empirical scratching to ensure the embryo meets the uterus at the peak of receptivity.",
+          "<strong>Inflammation Management:</strong> If chronic inflammation is present, we treat the underlying cause rather than attempting to 're-injure' the tissue.",
+          "<strong>Hormonal Synchronization:</strong> Ensuring optimal progesterone levels and receptor sensitivity is far more critical than mechanical stimulation."
+        ]
+      },
+      {
+        "type": "heading",
+        "title": "Summary & Next Steps"
+      },
+      {
+        "type": "paragraphs",
+        "paragraphs": [
+          "If you have experienced multiple failed transfers, please know that you are not alone, and there is a path forward. We don't believe in factory-line protocols; we believe in digging deeper into the 'why' behind your RIF.",
+          "I invite you to visit me at Nova IVF Fertility in Bengaluru to review your previous cycles and build a bespoke, evidence-based plan that prioritizes your unique biological needs."
         ]
       }
     ]
