@@ -4,7 +4,7 @@
         
    <url>
       <loc>https://www.drsantoshguptaivf.com/</loc>
-      <lastmod>2026-12-21</lastmod>
+      <lastmod>2026-12-23</lastmod>
       <priority>1.00</priority>
       <image:image>
          <image:loc>https://www.drsantoshguptaivf.com/assets/images/Cover2.jpg</image:loc>
@@ -159,7 +159,7 @@
 
    <url>
       <loc>https://www.drsantoshguptaivf.com/blog.html</loc>
-      <lastmod>2026-12-21</lastmod>
+      <lastmod>2026-12-23</lastmod>
       <priority>0.80</priority>
    </url>
 
@@ -514,6 +514,16 @@
       <image:image>
          <image:loc>https://www.drsantoshguptaivf.com/assets/images/gallery-22.jpg</image:loc>
          <image:title>Growth Hormone Therapy in IVF Treatment</image:title>
+      </image:image>
+   </url>
+
+   <url>
+      <loc>https://www.drsantoshguptaivf.com/sperm-dna-fragmentation-varicocelectomy-vs-antioxidants-vs-tesa-bengaluru.html</loc>
+      <lastmod>2026-12-23</lastmod>
+      <priority>0.80</priority>
+      <image:image>
+         <image:loc>https://www.drsantoshguptaivf.com/assets/images/gallery-22.jpg</image:loc>
+         <image:title>Sperm DNA Fragmentation Treatment Strategies by Dr. Santosh Gupta</image:title>
       </image:image>
    </url>
 
