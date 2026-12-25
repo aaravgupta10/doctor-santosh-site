@@ -2477,8 +2477,8 @@
     "excerpt": "For couples facing recurrent implantation failure, the focus is shifting from mechanical endometrial injury to precise molecular receptivity. Dr. Santosh Gupta explains the modern approach to preparing the uterus for success.",
     "cta_headline": "Consultation CTA Headline",
     "cta_text": "Schedule a personalized consultation with Dr. Santosh Gupta at Nova IVF Fertility in Koramangala or Bannerghatta Road, Bengaluru.",
-    "published": false,
-    "published_date": null,
+    "published": true,
+    "published_date": "2026-12-25",
     "sections": [
       {
         "type": "intro",
@@ -2630,6 +2630,91 @@
         "paragraphs": [
           "Your fertility journey is unique, and your treatment plan should be too. If you have faced repeated failures, we need to look deeper than just 'scratching' the surface.",
           "I invite you to visit my clinic in Koramangala or Bannerghatta Road to discuss a personalized, evidence-based approach to your next embryo transfer. Together, we will find the answers you need."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "mini-ivf-low-amh-bengaluru",
+    "title": "Mini-IVF for Low AMH: A Gentle, High-Quality Approach to Ovarian Stimulation",
+    "category": "Fertility Treatments",
+    "seo_title": "Mini-IVF for Low AMH & Poor Reserve | Dr. Santosh Gupta Bengaluru",
+    "meta_description": "Struggling with low AMH? Dr. Santosh Gupta explains how Mini-IVF offers a personalized, gentle approach to egg retrieval for women with poor ovarian reserve.",
+    "og_description": "Discover if Mini-IVF is the right path for your fertility journey. Dr. Santosh Gupta discusses customized stimulation protocols for low AMH in Bengaluru.",
+    "image": "assets/images/gallery-22.jpg",
+    "image_alt": "Dr. Santosh Gupta consulting a patient at Nova IVF Fertility, Bengaluru",
+    "image_title": "Dr. Santosh Gupta Mini-IVF Consultation",
+    "excerpt": "Mini-IVF focuses on quality over quantity, offering a patient-friendly alternative for those with diminished ovarian reserve. Learn how this protocol optimizes success.",
+    "cta_headline": "Ready for a Personalized Fertility Plan?",
+    "cta_text": "Schedule a personalized consultation with Dr. Santosh Gupta at Nova IVF Fertility in Koramangala or Bannerghatta Road, Bengaluru.",
+    "published": false,
+    "published_date": null,
+    "sections": [
+      {
+        "type": "intro",
+        "paragraphs": [
+          "For many women diagnosed with low Anti-Müllerian Hormone (AMH) levels, the prospect of conventional IVF can feel overwhelming. The pressure of high-dose injections and the fear of poor response often lead to unnecessary stress.",
+          "At my practice in Bengaluru, I prioritize a philosophy of 'less is more' for patients with poor ovarian reserve. Mini-IVF, or Minimal Stimulation IVF, is a refined protocol designed to prioritize egg quality rather than just the total number of follicles.",
+          "This approach is particularly effective for women who may not respond well to aggressive stimulation, offering a more ethical and sustainable path to parenthood."
+        ]
+      },
+      {
+        "type": "heading",
+        "title": "Understanding the Mini-IVF Philosophy"
+      },
+      {
+        "type": "paragraphs",
+        "paragraphs": [
+          "Unlike conventional IVF which aims to recruit as many follicles as possible using high-dose gonadotropins, Mini-IVF uses lower doses of medication, often combined with oral fertility drugs like Letrozole or Clomiphene. The goal is to recruit a smaller cohort of high-quality eggs that are more likely to result in healthy, euploid embryos.",
+          "By reducing the hormonal burden on the body, we not only decrease the risk of side effects but also create a more natural environment for the ovaries to function. This is especially beneficial for women aged 35+ who are navigating the complexities of diminished ovarian reserve."
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "fa-solid fa-notes-medical",
+        "title": "Clinical Takeaway",
+        "text": "Mini-IVF is not about 'low success'; it is about 'targeted success.' By avoiding over-stimulation, we preserve the biological integrity of the oocytes, which is the most critical factor in achieving a successful pregnancy."
+      },
+      {
+        "type": "heading",
+        "title": "Why Choose Mini-IVF?"
+      },
+      {
+        "type": "cards",
+        "cards": [
+          {
+            "icon": "fa-solid fa-circle-check",
+            "title": "Reduced Medication Costs",
+            "description": "Lower dosages mean fewer injections and reduced pharmacy expenses, making the cycle more accessible."
+          },
+          {
+            "icon": "fa-solid fa-circle-check",
+            "title": "Lower OHSS Risk",
+            "description": "The gentle nature of the protocol significantly minimizes the risk of Ovarian Hyperstimulation Syndrome."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "title": "Evidence-Based Guidance"
+      },
+      {
+        "type": "list",
+        "items": [
+          "<strong>Egg Quality vs. Quantity:</strong> Research indicates that in cases of low AMH, high-dose stimulation does not necessarily yield more euploid embryos. Mini-IVF focuses on the 'quality over quantity' principle.",
+          "<strong>Patient Comfort:</strong> Fewer injections and shorter stimulation phases lead to a significantly better experience for working professionals in Bengaluru.",
+          "<strong>Customization:</strong> Every protocol is tailored based on your baseline antral follicle count (AFC) and previous cycle history."
+        ]
+      },
+      {
+        "type": "heading",
+        "title": "Summary & Next Steps"
+      },
+      {
+        "type": "paragraphs",
+        "paragraphs": [
+          "Low AMH is not a closed door; it is simply a signal that your fertility journey requires a more nuanced, individualized strategy. I invite you to discuss whether a Mini-IVF or a DuoStim protocol might be the right fit for your specific clinical profile.",
+          "Let us move away from factory-line protocols and focus on a transparent, ethical approach to building your family. I am here to support you at every step of this journey."
         ]
       }
     ]
