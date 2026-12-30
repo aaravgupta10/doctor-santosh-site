@@ -4,7 +4,7 @@
         
    <url>
       <loc>https://www.drsantoshguptaivf.com/</loc>
-      <lastmod>2026-12-28</lastmod>
+      <lastmod>2026-12-30</lastmod>
       <priority>1.00</priority>
       <image:image>
          <image:loc>https://www.drsantoshguptaivf.com/assets/images/Cover2.jpg</image:loc>
@@ -159,7 +159,7 @@
 
    <url>
       <loc>https://www.drsantoshguptaivf.com/blog.html</loc>
-      <lastmod>2026-12-28</lastmod>
+      <lastmod>2026-12-30</lastmod>
       <priority>0.80</priority>
    </url>
 
@@ -544,6 +544,16 @@
       <image:image>
          <image:loc>https://www.drsantoshguptaivf.com/assets/images/gallery-22.jpg</image:loc>
          <image:title>Endometrial receptivity consultation with Dr. Santosh Gupta</image:title>
+      </image:image>
+   </url>
+
+   <url>
+      <loc>https://www.drsantoshguptaivf.com/mini-ivf-low-amh-bengaluru.html</loc>
+      <lastmod>2026-12-30</lastmod>
+      <priority>0.80</priority>
+      <image:image>
+         <image:loc>https://www.drsantoshguptaivf.com/assets/images/gallery-22.jpg</image:loc>
+         <image:title>Dr. Santosh Gupta Mini-IVF Consultation</image:title>
       </image:image>
    </url>
 

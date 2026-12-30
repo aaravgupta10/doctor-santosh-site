@@ -2647,8 +2647,8 @@
     "excerpt": "Mini-IVF focuses on quality over quantity, offering a patient-friendly alternative for those with diminished ovarian reserve. Learn how this protocol optimizes success.",
     "cta_headline": "Ready for a Personalized Fertility Plan?",
     "cta_text": "Schedule a personalized consultation with Dr. Santosh Gupta at Nova IVF Fertility in Koramangala or Bannerghatta Road, Bengaluru.",
-    "published": false,
-    "published_date": null,
+    "published": true,
+    "published_date": "2026-12-30",
     "sections": [
       {
         "type": "intro",
@@ -2800,6 +2800,91 @@
         "paragraphs": [
           "Recurrent IVF failure is emotionally taxing, but it is not a dead end. By shifting the focus from generic procedures like the endometrial scratch to personalized, data-driven optimization, we can often find the missing link in your fertility journey.",
           "If you are seeking a second opinion or a more transparent approach to your treatment in Bengaluru, I am here to review your history and build a path forward together."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "duostim-protocol-for-low-amh-bengaluru",
+    "title": "DuoStim Protocol: A Strategic Approach for Low AMH and Poor Ovarian Reserve",
+    "category": "Advanced IVF Protocols",
+    "seo_title": "DuoStim for Low AMH & Poor Ovarian Reserve | Dr. Santosh Gupta",
+    "meta_description": "Struggling with low AMH? Dr. Santosh Gupta explains how the DuoStim protocol helps women in Bengaluru maximize egg yield and IVF success rates. Learn more.",
+    "og_description": "Discover how the DuoStim protocol offers a personalized path for women with low AMH and poor ovarian reserve to improve IVF outcomes.",
+    "image": "assets/images/gallery-22.jpg",
+    "image_alt": "Dr. Santosh Gupta consulting a patient in Bengaluru about low AMH and DuoStim protocols",
+    "image_title": "DuoStim Protocol for Low AMH and Poor Ovarian Reserve",
+    "excerpt": "For patients with diminished ovarian reserve, traditional IVF cycles may yield limited embryos. DuoStim offers a dual-stimulation strategy to maximize your chances within a single month.",
+    "cta_headline": "Ready for a Personalized Fertility Plan?",
+    "cta_text": "Schedule a personalized consultation with Dr. Santosh Gupta at Nova IVF Fertility in Koramangala or Bannerghatta Road, Bengaluru.",
+    "published": false,
+    "published_date": null,
+    "sections": [
+      {
+        "type": "intro",
+        "paragraphs": [
+          "In the landscape of fertility treatment, a low Anti-Mullerian Hormone (AMH) level often leads to anxiety regarding the number of eggs retrieved during an IVF cycle. For many, the conventional 'one-cycle-at-a-time' approach can feel slow and emotionally taxing.",
+          "At my practice in Bengaluru, I prioritize evidence-based, customized protocols that respect your time and biological potential. One of the most effective tools in our arsenal for poor ovarian reserve is the DuoStim (Dual Stimulation) protocol.",
+          "This approach is designed to capture multiple cohorts of follicles within a single menstrual cycle, effectively doubling the opportunity for embryo creation."
+        ]
+      },
+      {
+        "type": "heading",
+        "title": "What is the DuoStim Protocol?"
+      },
+      {
+        "type": "paragraphs",
+        "paragraphs": [
+          "DuoStim involves performing two separate ovarian stimulation phases within one menstrual cycle. The first stimulation occurs in the follicular phase, as is standard in conventional IVF. Following the first egg retrieval, a second stimulation phase begins shortly after, often in the luteal phase.",
+          "By utilizing the natural recruitment of follicles that occurs in waves throughout the month, we can bypass the limitations of a single-cycle approach. This is particularly beneficial for women with low AMH who may only produce 1-3 follicles per cycle."
+        ]
+      },
+      {
+        "type": "callout",
+        "icon": "fa-solid fa-notes-medical",
+        "title": "Clinical Takeaway",
+        "text": "DuoStim is not for everyone. It is specifically indicated for patients with poor ovarian reserve or those who have experienced poor response in previous IVF cycles, allowing for a higher cumulative embryo count."
+      },
+      {
+        "type": "heading",
+        "title": "Why Consider DuoStim in Bengaluru?"
+      },
+      {
+        "type": "cards",
+        "cards": [
+          {
+            "icon": "fa-solid fa-circle-check",
+            "title": "Efficiency",
+            "description": "Reduces the overall time spent in treatment by banking more embryos in a shorter window."
+          },
+          {
+            "icon": "fa-solid fa-circle-check",
+            "title": "Higher Yield",
+            "description": "Increases the total number of oocytes retrieved, which is critical when baseline reserves are low."
+          }
+        ]
+      },
+      {
+        "type": "heading",
+        "title": "Evidence-Based Guidance"
+      },
+      {
+        "type": "list",
+        "items": [
+          "<strong>Biological Recruitment:</strong> Research indicates that follicular growth occurs in waves, not just once per cycle, allowing for successful luteal phase stimulation.",
+          "<strong>Embryo Banking:</strong> By aggregating embryos from two stimulations, we increase the likelihood of having a viable blastocyst for PGT-A testing.",
+          "<strong>Safety First:</strong> We monitor hormone levels closely to ensure that the second stimulation is as safe and effective as the first, maintaining our commitment to OHSS prevention."
+        ]
+      },
+      {
+        "type": "heading",
+        "title": "Summary & Next Steps"
+      },
+      {
+        "type": "paragraphs",
+        "paragraphs": [
+          "Navigating low ovarian reserve requires a partner who understands the nuance of your biology. My goal is to provide you with a transparent, ethical, and highly personalized roadmap to parenthood.",
+          "If you are looking for a specialist in Bengaluru who focuses on advanced stimulation protocols like DuoStim, I invite you to discuss your history and goals during a consultation at Nova IVF Fertility."
         ]
       }
     ]
